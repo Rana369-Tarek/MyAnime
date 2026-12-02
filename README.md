@@ -102,7 +102,7 @@ Application screenshots will be added to the `screenshots/` directory.
 
 |                 Login                |                   Home                   |
 | :----------------------------------: | :------------------------------------------: |
-| ![Login](screenshots\login.jpg) | ![Home](screenshots/home.jpg) |
+| ![login](screenshots\login.jpg) | ![Home](screenshots/home.jpg) |
 
 |               Search             |                  Anime Details                  |
 | :----------------------------------------: | :----------------------------------------: |
