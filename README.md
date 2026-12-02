@@ -351,7 +351,7 @@ A custom `ApiException` class is used to provide meaningful error messages to th
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Rana369-Tarek/MyAnime.git
 ```
 
 ### 2. Navigate to the project directory
