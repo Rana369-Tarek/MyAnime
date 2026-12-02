@@ -102,15 +102,15 @@ Application screenshots will be added to the `screenshots/` directory.
 
 |                 Login                |                   Home                   |
 | :----------------------------------: | :------------------------------------------: |
-| ![Home Screen](screenshots\Login.jpg) | ![Discover Screen](screenshots/Home.jpg) |
+| ![Login](screenshots\login.jpg) | ![Home](screenshots/home.jpg) |
 
 |               Search             |                  Anime Details                  |
 | :----------------------------------------: | :----------------------------------------: |
-| ![Details Screen](screenshots/Search.jpg) | ![My List Screen](screenshots/Details.jpg) |
+| ![Search ](screenshots/Search.jpg) | ![Anime Details](screenshots/Details.jpg) |
 
 |               Favourites            |                  Sidebar                 |
 | :----------------------------------------: | :----------------------------------------: |
-| ![Details Screen](screenshots/Favourites.jpg) | ![My List Screen](screenshots/Sidebar.jpg) |
+| ![Favourites](screenshots/Favourites.jpg) | ![Sidebar](screenshots/Sidebar.jpg) |
 
 ---
 
